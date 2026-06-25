@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "source-app", "source-app", "{429A5096-6384-A2BA-F52A-AE083EF9DDB2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AngularJS_Demo", "source-app\AngularJS_Demo.csproj", "{4E1342EE-7D60-4882-FB89-E225533672EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E1342EE-7D60-4882-FB89-E225533672EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E1342EE-7D60-4882-FB89-E225533672EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E1342EE-7D60-4882-FB89-E225533672EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E1342EE-7D60-4882-FB89-E225533672EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{4E1342EE-7D60-4882-FB89-E225533672EB} = {429A5096-6384-A2BA-F52A-AE083EF9DDB2}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AE393FC6-C5F1-45EC-A277-8951F6E90B54}
+	EndGlobalSection
+EndGlobal
